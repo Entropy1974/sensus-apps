@@ -2,7 +2,9 @@
 
 A Homebrew app list for the Volvo Sensus screen. In Homebrew, add the repository `Entropy1974/sensus-apps`.
 
-It lists one app: Lysview 2.1.0, built from the same source as [Zephyre195/lysviewv2.0](https://github.com/Zephyre195/lysviewv2.0) at 2.1.0. The shared Android Auto key that upstream ships is not in this build. The finished package is attached to the [v2.1.0 release](https://github.com/Entropy1974/sensus-apps/releases/tag/v2.1.0).
+It lists Lysview 2.1.0, built from the same source as [Zephyre195/lysviewv2.0](https://github.com/Zephyre195/lysviewv2.0) at 2.1.0. The shared Android Auto key that upstream ships is not in this build. The finished package is attached to the [v2.1.0 release](https://github.com/Entropy1974/sensus-apps/releases/tag/v2.1.0).
+
+It also lists [Sound](https://github.com/Enzo-Amorim/sensus-apps/tree/main/sound) 0.1.2-beta, an equalizer by Enzo (MIT license). Homebrew downloads the unmodified package from the author's repository.
 
 ## Credit
 
