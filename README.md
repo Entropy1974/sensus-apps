@@ -6,6 +6,12 @@ It lists Lysview 2.1.0, built from the same source as [Zephyre195/lysviewv2.0](h
 
 It also lists [Sound](https://github.com/Enzo-Amorim/sensus-apps/tree/main/sound) 0.1.2-beta, an equalizer by Enzo (MIT license). Homebrew downloads the unmodified package from the author's repository.
 
+It also lists [Supernova](https://github.com/sakramentas/supernova) 0.7.4, a web browser by The Supernova contributors (MIT license). Use it only while parked.
+
+It also lists [Quick Start](https://github.com/aaayd/SPAppstore-Repo/pull/16) 1.3.2 by bfvogel ([PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0)), which raises the priority of one chosen app when the car starts. It is off until you choose an app and tap **Boost**. Required Notice: Copyright (c) 2026 aaayd (https://github.com/aaayd).
+
+Homebrew downloads both unmodified packages from pinned commits in the authors' repositories.
+
 ## Credit
 
 Lysview is by Zephyre195. Android Auto in it is Android Auto+ by aaayd and contributors. The head-unit support is OpenIHU by aaayd. This list does not change their work beyond leaving out that shared key.
