@@ -15,6 +15,20 @@
       "ihu": [
         "3.2"
       ]
+    },
+    {
+      "id": "0x000000AD",
+      "name": "Sound",
+      "version": "0.1.2-beta",
+      "versionCode": 3,
+      "summary": "Beta. An equalizer with presets for the car's own amplifier: heard working in one parked car. New: a bass boost, not run in a car yet.",
+      "author": "Enzo",
+      "url": "https://raw.githubusercontent.com/Enzo-Amorim/sensus-apps/c2caa65fd00b131f2f39a9b35ae6d936d5221409/packages/0x000000AD-0.1.2-beta.zip",
+      "size": 46375,
+      "sha256": "1913f5034ee052b59ad5c335dc5b450120fe6e1692432a2375af2179f85f89e5",
+      "ihu": [
+        "3.2"
+      ]
     }
   ]
 }
