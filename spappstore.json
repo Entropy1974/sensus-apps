@@ -5,13 +5,13 @@
     {
       "id": "0x000000B9",
       "name": "Lysview",
-      "version": "2.9.0-us",
-      "versionCode": 23,
+      "version": "2.9.1-us",
+      "versionCode": 24,
       "summary": "CarPlay in full view with a US dashboard: driver-display map and gauges, gas stations, weather, themes. At your own risk.",
       "author": "Zephyre195",
-      "url": "https://github.com/Entropy1974/sensus-apps/releases/download/v2.9.0-us/0x000000B9-2.9.0-us.zip",
-      "size": 3879864,
-      "sha256": "2d59c3095497aaa5864f1e9f0418bffd74cf53667082e98a571a673abed8246a",
+      "url": "https://github.com/Entropy1974/sensus-apps/releases/download/v2.9.1-us/0x000000B9-2.9.1-us.zip",
+      "size": 3880910,
+      "sha256": "083d19ea919a7523664740621302f10bbce79029bcdff7db69c2a94f7a5cb238",
       "ihu": [
         "3.2"
       ]
