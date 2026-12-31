@@ -59,6 +59,20 @@
       "ihu": [
         "3.2"
       ]
+    },
+    {
+      "id": "0x00000123",
+      "name": "Coconut Dumper",
+      "version": "1.0.2",
+      "versionCode": 100102,
+      "summary": "Read-only copy of the head unit to a USB stick for the Coconut emulator. Pick only QSPI flash.",
+      "author": "ACPIAML",
+      "url": "https://github.com/Entropy1974/sensus-apps/releases/download/coconutdumper-1.0.2/0x00000123-1.0.2.zip",
+      "size": 77228,
+      "sha256": "3b2bbf84a158349c6f0be668fc7c737ea7b2a6fb71dd44d08bff0774062029a1",
+      "ihu": [
+        "3.2"
+      ]
     }
   ]
 }
