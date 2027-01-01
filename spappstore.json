@@ -5,13 +5,13 @@
     {
       "id": "0x000000B9",
       "name": "Lumen",
-      "version": "2.9.7-us",
-      "versionCode": 30,
+      "version": "2.9.8-us",
+      "versionCode": 31,
       "summary": "CarPlay in full view with a US dashboard: driver-display map and gauges, gas stations, weather, themes. At your own risk.",
       "author": "Zephyre195",
-      "url": "https://github.com/Entropy1974/sensus-apps/releases/download/v2.9.7-us/0x000000B9-2.9.7-us.zip",
-      "size": 3905533,
-      "sha256": "fce4e9f1440edab4f02875dd261f64630137fb9d2e1c3cb53024ed40139de4ea",
+      "url": "https://github.com/Entropy1974/sensus-apps/releases/download/v2.9.8-us/0x000000B9-2.9.8-us.zip",
+      "size": 3913714,
+      "sha256": "cee7e2c4f5b8338e5e16b986364f4deb4fe42eb6ab71624f8ae3d198de77d5b5",
       "ihu": [
         "3.2"
       ]
